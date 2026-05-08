@@ -70,21 +70,21 @@ function addStar() {
 Array(200).fill().forEach(addStar);
 
 // Background
-const spaceTexture = new THREE.TextureLoader().load("./black.jpg")
+const spaceTexture = new THREE.TextureLoader().load("/black.jpg")
 scene.background = spaceTexture;
 
 // Character
 //const dreTexture = new THREE.TextureLoader().load("./dre.png");
 //const dre = new THREE.Mesh(
 //  new THREE.BoxGeometry(3,3,3),
-// new THREE.MeshBasicMaterial({map: dreTexture})
+//  new THREE.MeshBasicMaterial({map: dreTexture})
 //);
 ///
 //scene.add(dreTexture);
 
 // Moon
-const moonTexture = new THREE.TextureLoader().load("./moon.jpg");
-const surfaceTexture = new THREE.TextureLoader().load("./surface.png");
+const moonTexture = new THREE.TextureLoader().load("/moon.jpg");
+const surfaceTexture = new THREE.TextureLoader().load("/surface.png");
 
 const moon = new THREE.Mesh(
   new THREE.SphereGeometry(3, 32, 32),
