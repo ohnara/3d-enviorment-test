@@ -1,11 +1,9 @@
-import '/src/style.css';
+import './style.css';
 
 import * as THREE from 'three';
 
-import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js'
-import { TextureLoader } from 'three';
-import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
-
+import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 
 // Scene
 const scene = new THREE.Scene();
@@ -35,33 +33,35 @@ const torusMaterial = new THREE.MeshStandardMaterial({
 });
 
 const Torus = new THREE.Mesh(torusGeometry, torusMaterial);
-
 scene.add(Torus);
 
 // Light
 const pointLight = new THREE.PointLight(0xffffff);
-pointLight.position.set(5,5,5);
+pointLight.position.set(5, 5, 5);
 pointLight.intensity = 2;
 
-
 const ambientLight = new THREE.AmbientLight(0xffffff);
-scene.add(pointLight, ambientLight);
 ambientLight.intensity = 0.5;
 
-// Tools
+scene.add(pointLight, ambientLight);
+
+// Helpers
 const lightHelper = new THREE.PointLightHelper(pointLight);
-const gridHelper = new THREE.GridHelper(0, 0);
+const gridHelper = new THREE.GridHelper(100, 100);
 scene.add(lightHelper, gridHelper);
 
+// Controls
 const controls = new OrbitControls(camera, renderer.domElement);
 
 // Stars
 function addStar() {
-  const starGemoetry = new THREE.SphereGeometry(0.25, 3, 1);
-  const starMaterial = new THREE.MeshStandardMaterial({color: 0xffffff});
-  const star = new THREE.Mesh(starGemoetry, starMaterial);
+  const starGeometry = new THREE.SphereGeometry(0.25, 3, 1);
+  const starMaterial = new THREE.MeshStandardMaterial({ color: 0xffffff });
+  const star = new THREE.Mesh(starGeometry, starMaterial);
 
-  const [x, y, z] = Array(10).fill().map(() => THREE.MathUtils.randFloatSpread(120));
+  const [x, y, z] = Array(3)
+    .fill()
+    .map(() => THREE.MathUtils.randFloatSpread(120));
 
   star.position.set(x, y, z);
   scene.add(star);
@@ -69,22 +69,13 @@ function addStar() {
 
 Array(200).fill().forEach(addStar);
 
-// Background
-const spaceTexture = new THREE.TextureLoader().load("/black.jpg")
+// Background (MUST be in /public folder)
+const spaceTexture = new THREE.TextureLoader().load('/black.jpg');
 scene.background = spaceTexture;
 
-// Character
-//const dreTexture = new THREE.TextureLoader().load("./dre.png");
-//const dre = new THREE.Mesh(
-//  new THREE.BoxGeometry(3,3,3),
-//  new THREE.MeshBasicMaterial({map: dreTexture})
-//);
-///
-//scene.add(dreTexture);
-
-// Moon
-const moonTexture = new THREE.TextureLoader().load("/moon.jpg");
-const surfaceTexture = new THREE.TextureLoader().load("/surface.png");
+// Moon textures (MUST be in /public folder)
+const moonTexture = new THREE.TextureLoader().load('/moon.jpg');
+const surfaceTexture = new THREE.TextureLoader().load('/surface.png');
 
 const moon = new THREE.Mesh(
   new THREE.SphereGeometry(3, 32, 32),
@@ -92,24 +83,21 @@ const moon = new THREE.Mesh(
     map: moonTexture,
     normalMap: surfaceTexture,
   })
-
 );
 
-moon.position.set(15, 30, 20)
-
+moon.position.set(15, 30, 20);
 scene.add(moon);
 
-// Animation
+// Animation loop
 function animate() {
- requestAnimationFrame(animate);
- 
+  requestAnimationFrame(animate);
+
   Torus.rotation.x += 0.01;
   Torus.rotation.y += 0.001;
   Torus.rotation.z += 0.01;
 
   controls.update();
-
   renderer.render(scene, camera);
 }
 
-animate()
+animate();
