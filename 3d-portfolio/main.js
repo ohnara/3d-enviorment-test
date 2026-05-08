@@ -99,7 +99,6 @@ moon.position.set(15, 30, 20)
 
 scene.add(moon);
 
-
 // Animation
 function animate() {
   requestAnimationFrame(animate);
