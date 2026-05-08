@@ -24,31 +24,69 @@ const renderer = new THREE.WebGLRenderer({
 
 renderer.setPixelRatio(window.devicePixelRatio);
 renderer.setSize(window.innerWidth, window.innerHeight);
+renderer.shadowMap.enabled = true
+renderer.gammaOutput = true
 
 // Geometry
-const torusGeometry = new THREE.TorusGeometry(5, 1);
+const torusGeometry = new THREE.TorusGeometry(8, 0.1);
 const torusMaterial = new THREE.MeshStandardMaterial({
   color: 0xffffff,
   wireframe: false,
 });
 
+
 const Torus = new THREE.Mesh(torusGeometry, torusMaterial);
 scene.add(Torus);
+const Torus2 = new THREE.Mesh(torusGeometry, torusMaterial);
+scene.add(Torus2);
+const Torus3 = new THREE.Mesh(torusGeometry, torusMaterial);
+scene.add(Torus3);
+const Torus4 = new THREE.Mesh(torusGeometry, torusMaterial);
+scene.add(Torus4);
 
-// Light
-const pointLight = new THREE.PointLight(0xffffff);
-pointLight.position.set(5, 5, 5);
-pointLight.intensity = 2;
+// LIGHTS
 
-const ambientLight = new THREE.AmbientLight(0xffffff);
-ambientLight.intensity = 0.5;
+				const hemiLight = new THREE.HemisphereLight( 0xffffff, 0xffffff, 2 );
+				hemiLight.color.setHSL( 0.6, 1, 0.6 );
+				hemiLight.groundColor.setHSL( 0.095, 1, 0.75 );
+				hemiLight.position.set( 0, 50, 0 );
+				scene.add( hemiLight );
 
-scene.add(pointLight, ambientLight);
+
+				//
+
+				const dirLight = new THREE.DirectionalLight( 0xffffff, 3 );
+				dirLight.color.setHSL( 0.1, 1, 0.95 );
+				dirLight.position.set( - 1, 1.75, 1 );
+				dirLight.position.multiplyScalar( 30 );
+				scene.add( dirLight );
+
+				dirLight.castShadow = true;
+
+				dirLight.shadow.mapSize.width = 2048;
+				dirLight.shadow.mapSize.height = 2048;
+
+				const d = 50;
+
+				dirLight.shadow.camera.left = - d;
+				dirLight.shadow.camera.right = d;
+				dirLight.shadow.camera.top = d;
+				dirLight.shadow.camera.bottom = - d;
+
+				dirLight.shadow.camera.far = 3500;
+				dirLight.shadow.bias = - 0.0001;
+
+
 
 // Helpers
-const lightHelper = new THREE.PointLightHelper(pointLight);
-const gridHelper = new THREE.GridHelper(100, 100);
-scene.add(lightHelper, gridHelper);
+const gridHelper = new THREE.GridHelper(100, 100);	
+scene.add(gridHelper);
+const dirLightHelper = new THREE.DirectionalLightHelper( dirLight, 10 );
+scene.add( dirLightHelper );
+
+const hemiLightHelper = new THREE.HemisphereLightHelper( hemiLight, 10 );
+scene.add( hemiLightHelper );
+
 
 // Controls
 const controls = new OrbitControls(camera, renderer.domElement);
@@ -69,11 +107,11 @@ function addStar() {
 
 Array(200).fill().forEach(addStar);
 
-// Background (MUST be in /public folder)
+// Background 
 const spaceTexture = new THREE.TextureLoader().load('/black.jpg');
 scene.background = spaceTexture;
 
-// Moon textures (MUST be in /public folder)
+// Moon textures 
 const moonTexture = new THREE.TextureLoader().load('/moon.jpg');
 const surfaceTexture = new THREE.TextureLoader().load('/surface.png');
 
@@ -88,13 +126,38 @@ const moon = new THREE.Mesh(
 moon.position.set(15, 30, 20);
 scene.add(moon);
 
+// Models
+const loader = new GLTFLoader();
+
+let nature;
+
+loader.load(
+  "/models/nature.glb",
+  (gltf) => {
+    nature = gltf.scene;
+
+    scene.add(nature);
+  }
+);
+
+
+
+
 // Animation loop
 function animate() {
   requestAnimationFrame(animate);
 
   Torus.rotation.x += 0.01;
-  Torus.rotation.y += 0.001;
-  Torus.rotation.z += 0.01;
+  Torus.rotation.x -= 0.01;
+
+  Torus2.rotation.y += 0.01;
+  Torus2.rotation.x -= 0.01;
+
+  Torus3.rotation.z += 0.01;
+  Torus3.rotation.x -= 0.01;
+
+  Torus4.rotation.x += 0.01;
+  Torus4.rotation.x -= 0.01;
 
   controls.update();
   renderer.render(scene, camera);
