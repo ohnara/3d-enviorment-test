@@ -1,4 +1,4 @@
-import './style.css';
+import '/src/style.css';
 
 import * as THREE from 'three';
 
@@ -101,7 +101,7 @@ scene.add(moon);
 
 // Animation
 function animate() {
-  requestAnimationFrame(animate);
+ requestAnimationFrame(animate);
  
   Torus.rotation.x += 0.01;
   Torus.rotation.y += 0.001;
@@ -112,4 +112,4 @@ function animate() {
   renderer.render(scene, camera);
 }
 
-animate();
+animate()
