@@ -1,6 +1,7 @@
 body {
   margin: 0;
   overflow: hidden;
+  background: black;
 }
 canvas {
   position: fixed;
@@ -11,4 +12,31 @@ h1{
   position: center;
   top: 0;
   color: aliceblue;
+}
+#popup {
+    width: 80%;
+    max-width: 220px;
+    padding: 20px;
+    background: rgba(20,20,40,0.9);
+    border: 1px solid #444;
+    color: white;
+    position: fixed;
+    top: 320px;
+    left: 830px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(21, 21, 255, 0.2);
+    font-family: Arial;
+    text-align: center;
+}
+
+h3 {
+    color: #b8c6ff;
+    margin: 0 0 8px 0;
+    border-color: #000000;
+}
+
+p {
+    color: #888;
+    margin: 0;
+    line-height: 1.4;
 }
