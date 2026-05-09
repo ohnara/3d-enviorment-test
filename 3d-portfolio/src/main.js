@@ -6,6 +6,7 @@ import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { CSS2DRenderer, CSS2DObject } from 'three/examples/jsm/renderers/CSS2DRenderer.js';
 
 
+alert("This is going to become a 3D potfolio using THREE.JS, Vite.js, Javascript, HTML and CSS. Come back soon!")
 // Scene
 const scene = new THREE.Scene();
 

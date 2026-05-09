@@ -1,0 +1,151 @@
+JavaScript Courses
+Basics
+Codecademy Introduction to JavaScript - Very good introduction. Pro subscription helpful but not necessary. (https://www.codecademy.com/learn/introduction-to-javascript)
+Khan Academy Intro to JS: Drawing and Animation - Completely free JavaScript intro. (https://www.khanacademy.org/computing/computer-programming/programming)
+Freecodecamp JavaScript Introduction - Popular free JavaScript course. (https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/)
+Intermediate
+Odin - Good intermediate course for JavaScript, covering topics like code organization, more advanced APIs, and basic CS concepts (https://www.theodinproject.com/paths/full-stack-javascript/courses/javascript)
+
+Reference Sources
+MDN - The best source for JavaScript on the web, by Mozilla. (https://developer.mozilla.org/en-US/)
+Web.dev - A good source for learning modern APIs and optimization tips, by Google. (https://web.dev/)
+W3Schools - An ok source for HTML, CSS, and  JS. (https://www.w3schools.com/)
+
+Blogs
+ByteofDev - A good source on web trends and optimization (shameless plug) (https://byteofdev.com/)
+CSS-Tricks - A popular blog on CSS and web development in general (https://css-tricks.com/)
+Logrocket Blog - Helpful tips on web development (https://blog.logrocket.com/)
+Smashing Magazine - Tips on UX and front end web development (https://www.smashingmagazine.com/)
+Codecademy
+Learn JavaScript | Codecademy
+Begin your web development journey with our JavaScript course. Explore dynamic scripting for interactive web solutions.
+Learn JavaScript | Codecademy
+freeCodeCamp.org
+Learn to Code — For Free
+freeCodeCamp.org
+JavaScript | The Odin Project
+The Odin Project empowers aspiring web developers to learn together for free
+Image
+MDN Web Docs
+MDN Web Docs
+The MDN Web Docs site provides information about Open Web technologies including HTML, CSS, and APIs for both Web sites and progressive web apps.
+Image
+kris — 12:41
+Resources for mockups:
+Website Mockup Generator
+Shots
+GraphicBurger
+Creatoom
+Mockups-design
+MOBB - 3D mockups
+Freepik (a subscription opens up a lot of resources)
+Website Mockup Generator
+Create free mockups of your website on a variety of devices in seconds
+Shots
+Shots - Create Amazing Mockups
+Create Amazing Mockups
+Shots - Create Amazing Mockups
+Creatoom
+Premium and free mockups psd - Creatoom
+✨ Big collection of premium and free mockups psd for branding, advertising and graphic design! You can get unlimited access to all mockup templates on our site ⭐
+Mockups Design
+Andrew
+Free Premium Mockups - Instant Download - Mockups-Design.com
+Download free mockups! Mockups Design is a site where you can find free premium mockups that can be used in your private and commercial work.
+Free Premium Mockups - Instant Download - Mockups-Design.com
+Resources for stock images:
+Lumni
+Unsplash
+Freepik
+Pexels
+Lummi — Free AI Stock Images, Illustrations & 3D
+Browse our collection of unique, royalty-free AI stock photos, illustrations, and 3D. Perfect for all your creative projects, each image is crafted by global digital artists.
+Lummi — Free AI Stock Images, Illustrations & 3D
+Beautiful Free Images & Pictures | Unsplash
+Beautiful, free images and photos that you can download and use for any project. Better than any royalty free or stock photos.
+Beautiful Free Images & Pictures | Unsplash
+A gem from @unknown-user 
+⁠unknown
+
+Simplified SVG creator:
+https://getwaves.io/
+
+SVG creator with adjustable settings:
+https://app.haikei.app/
+
+Smooth CSS shadow generator (multiple layers):
+https://shadows.brumm.af/
+
+Border radius generator:
+https://9elements.github.io/fancy-border-radius/
+
+Detailed CSS border and shadow generator (notably modern):
+https://neumorphism.io/#e0e0e0
+
+Colour palette generator:
+https://coolors.co/
+
+Colour contrast checker for web accessibility:
+https://webaim.org/resources/contrastchecker/?fcolor=B9D3DC&bcolor=000000
+Get Waves – Create SVG waves for your next design
+A free SVG wave generator to make unique SVG waves for your next web design. Choose a curve, adjust complexity, randomize!
+Get Waves – Create SVG waves for your next design
+Haikei
+A web-based design tool to generate unique SVG design assets for websites, social media, blog posts, desktop and mobile wallpapers, posters, and more! Our generators let you discover, customize, randomize, and export generative SVG design assets ready to use with your favorite design tools.
+Haikei
+Fancy Border Radius Generator
+Generator to build organic shapes with CSS3 border-radius
+Fancy Border Radius Generator
+Neumorphism/Soft UI CSS shadow generator
+CSS code generator that will help with colors, gradients and shadows to adapt this new design trend or discover its posibilities.
+Neumorphism/Soft UI CSS shadow generator
+@here I created this channel for everyone to reference key resources for your agency to work faster and be more productive. Here's everything we got so far:
+
+All our curated resources for freelancing:
+https://codestitch.app/web-design-resources
+
+Intermediate Website Starter Kit (SCSS) +blog
+https://github.com/CodeStitchOfficial/Intermediate-Website-Kit-SASS
+
+Intermediate Website Starter Kit (LESS) +blog
+https://github.com/CodeStitchOfficial/Intermediate-Website-Kit-LESS
+
+Advanced Website Starter Kit with E-commerce, Interactive Restaurant menu attached to a CMS, and more
+https://github.com/CodeStitchOfficial/Advanced-Website-Kit
+
+PageSpeed Handbook to get 100/100 PageSpeed Scores
+https://codestitch.app/page-speed-handbook
+
+Complete Guide To Freelancing And How To Start And Grow
+https://codestitch.app/complete-guide-to-freelancing
+
+Google Fonts Helper To Locally Host Fonts
+https://gwfh.mranftl.com/fonts
+
+Review, Edit, And Proofread AI content or have new content written by a copywriter
+https://aireviver.co.uk/
+
+CodeStitch Documentation
+https://codestitch.app/documentation
+
+CodeStitch Tutorial Videos
+https://codestitch.app/tutorials
+
+Latest CodeStitch News & Updates
+https://codestitch.app/news
+
+Send me a message if there's anything esle you think should be listed here!
+CodeStitch | High quality HTML and CSS only component library | No ...
+GitHub
+GitHub - CodeStitchOfficial/Intermediate-Website-Kit-SASS: The offi...
+The official CodeStitch Intermediate kit, featuring 11ty, Decap CMS and SASS - all set up for you! Perfect for websites of all sizes. - CodeStitchOfficial/Intermediate-Website-Kit-SASS
+The official CodeStitch Intermediate kit, featuring 11ty, Decap CMS and SASS - all set up for you! Perfect for websites of all sizes. - CodeStitchOfficial/Intermediate-Website-Kit-SASS
+GitHub
+GitHub - CodeStitchOfficial/Intermediate-Website-Kit-LESS: The offi...
+The official CodeStitch Intermediate kit, featuring 11ty, Decap CMS and LESS - all set up for you! Perfect for websites of all sizes. - CodeStitchOfficial/Intermediate-Website-Kit-LESS
+The official CodeStitch Intermediate kit, featuring 11ty, Decap CMS and LESS - all set up for you! Perfect for websites of all sizes.  - CodeStitchOfficial/Intermediate-Website-Kit-LESS
+GitHub
+GitHub - CodeStitchOfficial/Advanced-Website-Kit
+Contribute to CodeStitchOfficial/Advanced-Website-Kit development by creating an account on GitHub.
+Contribute to CodeStitchOfficial/Advanced-Website-Kit development by creating an account on GitHub.
+CodeStitch | High quality HTML and CSS only component library | No ...
